@@ -29,3 +29,33 @@ Select city,
 count(id) AS total_employees
 From june_intake.exercises.exercise2_employees
 Group by city;
+
+---7.GROUP BY and ORDER BY
+Select department,
+        AVG(salary) AS Avg_salary_per_depart
+From june_intake.exercises.exercise2_employees
+Group by department
+Order by AVG(salary) DESC;
+
+---8.HAVING Clause
+Select department,
+        SUM(salary) AS Total_salary
+From june_intake.exercises.exercise2_employees
+Group by department
+Having SUM(salary) > 100000;
+
+---9.Combining GROUP BY, HAVING, and ORDER BY
+Select Count(id) AS Number_of_employees,
+        city
+From june_intake.exercises.exercise2_employees
+GROUP BY city
+Having Count(id)>1
+Order by Count(id) DESC;
+
+---10.Combining Aggregate Functions
+Select department,
+        AVG(salary) AS highest_AVG_Salary
+From june_intake.exercises.exercise2_employees
+Group by department
+Order by AVG(salary) DESC
+LIMIT 1;
