@@ -1,8 +1,5 @@
 -- ============================================================
 -- BrightLearn Exercise 1: SQL Fundamentals (SELECT & Filtering)
--- Table: employees (5 rows: id, first_name, last_name,
---        department, salary, hire_date, city)
--- Expected output for each query is shown in the comments.
 -- ============================================================
 
 
