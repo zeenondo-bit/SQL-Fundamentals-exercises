@@ -12,8 +12,5 @@ These are the SQL exercises I completed during my BrightLearn data analytics tra
 ## Tools
 Databricks SQL to write and run the queries, and GitHub to keep a record of my work.
 
-## Related projects
-I've applied these skills in my case studies: [Retail Sales Analysis](https://github.com/zeenondo-bit/Retail_Sales_Analysis), [Bright Coffee Shop](https://github.com/zeenondo-bit/Bright-Coffee-Shop) and [BrightTV Analysis](https://github.com/zeenondo-bit/BrightTV_Analysis).
-
 ## Author
 **Zanele Nondo**, CIMA-qualified Senior Financial Analyst (FP&A) and Data Analyst
